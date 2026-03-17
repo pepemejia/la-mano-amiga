@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1773765004547,
+    "fecha": "2026-03-17T16:30:04.547Z",
+    "nombre": "israel",
+    "telefono": "7711234567",
+    "tipoArticulo": "electronica",
+    "marca": "apple",
+    "modelo": "iphone 14",
+    "estado": "bueno",
+    "ciudad": "pachuca",
+    "valorDeclarado": 14000,
+    "descripcion": "",
+    "estimadoMin": 4200,
+    "estimadoMax": 6300,
+    "origen": "formulario_web",
+    "status": "revisado"
+  },
+  {
+    "id": 1773770568829,
+    "fecha": "2026-03-17T18:02:48.829Z",
+    "nombre": "alvaro",
+    "telefono": "7712358854",
+    "tipoArticulo": "electronica",
+    "marca": "apple",
+    "modelo": "iphone 14",
+    "estado": "bueno",
+    "ciudad": "pachuca",
+    "valorDeclarado": 8000,
+    "descripcion": "",
+    "estimadoMin": 2400,
+    "estimadoMax": 3600,
+    "status": "nuevo",
+    "origen": "formulario_web"
+  }
+]

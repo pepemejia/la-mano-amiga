@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Administrador | La Mano Amiga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <section class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <p class="section-label">ACCESO ADMIN</p>
+      <h1>Panel Administrador</h1>
+      <p>Ingresa la contraseña para administrar cotizaciones, reglas y chatbot.</p>
+      <form id="loginForm" class="stack-form">
+        <input type="password" id="adminPassword" placeholder="Contraseña" required />
+        <button type="submit">Entrar</button>
+      </form>
+      <p class="login-error" id="loginError"></p>
+    </div>
+  </section>
+
+  <div id="adminApp" class="hidden">
+    <header class="admin-header">
+      <div class="admin-header-inner">
+        <div>
+          <p class="admin-eyebrow">LA MANO AMIGA</p>
+          <h1>Panel Administrador</h1>
+          <p class="admin-subtitle">Gestión de cotizaciones, reglas y base informativa del chatbot</p>
+        </div>
+        <div class="header-actions">
+          <a href="/" class="back-link">Volver al sitio</a>
+          <button id="logoutButton" class="logout-btn">Cerrar sesión</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="admin-container">
+      <section class="admin-card">
+        <div class="section-top">
+          <div>
+            <p class="section-label">COTIZACIONES</p>
+            <h2>Cotizaciones recibidas</h2>
+          </div>
+          <button id="reloadQuotes">Actualizar</button>
+        </div>
+
+        <div class="filters">
+          <input type="text" id="searchInput" placeholder="Buscar por nombre, teléfono o artículo" />
+          <select id="statusFilter">
+            <option value="">Todos los estatus</option>
+            <option value="nuevo">Nuevo</option>
+            <option value="revisado">Revisado</option>
+            <option value="contactado">Contactado</option>
+            <option value="cerrado">Cerrado</option>
+          </select>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Teléfono</th>
+                <th>Artículo</th>
+                <th>Estado</th>
+                <th>Rango</th>
+                <th>Estatus</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="quotesTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="admin-grid">
+        <section class="admin-card">
+          <div class="section-top">
+            <div>
+              <p class="section-label">REGLAS</p>
+              <h2>Reglas de cotización</h2>
+            </div>
+            <button id="reloadRules">Actualizar</button>
+          </div>
+
+          <form id="ruleForm" class="stack-form">
+            <input type="hidden" id="ruleId" />
+            <input type="text" id="ruleTipoArticulo" placeholder="Tipo de artículo" required />
+            <input type="text" id="ruleEstado" placeholder="Estado" required />
+            <input type="number" step="0.01" id="ruleMinPercent" placeholder="Porcentaje mínimo (ej. 0.35)" required />
+            <input type="number" step="0.01" id="ruleMaxPercent" placeholder="Porcentaje máximo (ej. 0.55)" required />
+            <input type="text" id="ruleRequisitos" placeholder="Requisitos separados por coma" />
+            <div class="form-actions">
+              <button type="submit" id="saveRuleButton">Guardar regla</button>
+              <button type="button" id="cancelEditButton" class="small-btn hidden">Cancelar edición</button>
+            </div>
+          </form>
+
+          <div id="rulesList" class="rules-list"></div>
+        </section>
+
+        <section class="admin-card">
+          <div class="section-top">
+            <div>
+              <p class="section-label">CHATBOT</p>
+              <h2>Base informativa</h2>
+            </div>
+            <button id="saveConfigButton">Guardar configuración</button>
+          </div>
+
+          <form id="configForm" class="stack-form">
+            <input type="text" id="empresa" placeholder="Empresa" />
+            <input type="text" id="slogan" placeholder="Slogan" />
+            <input type="text" id="horario" placeholder="Horario" />
+            <textarea id="ciudades" rows="3" placeholder="Ciudades separadas por coma"></textarea>
+            <textarea id="requisitosGenerales" rows="4" placeholder="Requisitos generales separados por coma"></textarea>
+            <textarea id="categorias" rows="3" placeholder="Categorías separadas por coma"></textarea>
+            <textarea id="politicas" rows="4" placeholder="Políticas separadas por coma"></textarea>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

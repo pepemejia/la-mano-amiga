@@ -1,0 +1,27 @@
+{
+  "empresa": "La Mano Amiga",
+  "slogan": "Cuando aprieta, ahí estamos",
+  "horario": "Cotización digital 24/7",
+  "ciudades": ["Pachuca", "Querétaro", "Tulancingo", "Juriquilla"],
+  "requisitosGenerales": [
+    "Identificación oficial vigente",
+    "Artículo sujeto a revisión física",
+    "La cotización es preliminar",
+    "El monto final se confirma en sucursal"
+  ],
+  "categorias": [
+    "joyeria",
+    "reloj",
+    "electronica",
+    "vehiculo",
+    "herramienta",
+    "electrodomestico",
+    "instrumento",
+    "otro"
+  ],
+  "politicas": [
+    "No se promete aprobación inmediata",
+    "No se garantiza el monto final sin revisión",
+    "La valuación depende del estado físico y demanda comercial"
+  ]
+}

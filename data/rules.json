@@ -1,0 +1,37 @@
+[
+  {
+    "tipoArticulo": "joyeria",
+    "estado": "excelente",
+    "minPercent": 0.65,
+    "maxPercent": 0.8,
+    "requisitos": ["INE", "Artículo físico", "Revisión en sucursal"]
+  },
+  {
+    "tipoArticulo": "joyeria",
+    "estado": "bueno",
+    "minPercent": 0.55,
+    "maxPercent": 0.7,
+    "requisitos": ["INE", "Artículo físico", "Revisión en sucursal"]
+  },
+  {
+    "tipoArticulo": "electronica",
+    "estado": "excelente",
+    "minPercent": 0.4,
+    "maxPercent": 0.55,
+    "requisitos": ["INE", "Cargador", "Equipo funcional"]
+  },
+  {
+    "tipoArticulo": "electronica",
+    "estado": "bueno",
+    "minPercent": 0.3,
+    "maxPercent": 0.45,
+    "requisitos": ["INE", "Equipo funcional"]
+  },
+  {
+    "tipoArticulo": "vehiculo",
+    "estado": "excelente",
+    "minPercent": 0.5,
+    "maxPercent": 0.65,
+    "requisitos": ["INE", "Factura", "Tarjeta de circulación"]
+  }
+]
